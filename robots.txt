@@ -1,5 +1,8 @@
 User-Agent: *
-Disallow: /
+Allow: /
+Disallow: /preview/
+Disallow: /products
+Disallow: /products/
 
 Host: https://www.9colon.com
 Sitemap: https://www.9colon.com/sitemap.xml
