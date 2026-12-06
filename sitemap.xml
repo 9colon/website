@@ -21,11 +21,6 @@
 <priority>0.9</priority>
 </url>
 <url>
-<loc>https://www.9colon.com/products.html</loc>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
 <loc>https://www.9colon.com/services/adobe-app-builder.html</loc>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -47,11 +42,6 @@
 </url>
 <url>
 <loc>https://www.9colon.com/contact.html</loc>
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://www.9colon.com/products/connectvia.html</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
